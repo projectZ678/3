@@ -1,0 +1,2 @@
+
+2. **Make the start script executable**  

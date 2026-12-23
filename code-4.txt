@@ -1,0 +1,2 @@
+
+Enjoy your fully self‑installing C2 server with an interactive Putty UI!

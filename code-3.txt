@@ -1,0 +1,5 @@
+
+   The server will continue running until you stop it (Ctrl‑C).
+
+5. **Optional: systemd service**  
+   For automatic start on boot, create `/etc/systemd/system/orkai-c2.service` with:
